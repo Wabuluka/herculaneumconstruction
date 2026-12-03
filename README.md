@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Herculaneum Construction: website
 
-## Getting Started
-
-First, run the development server:
+Next.js 16 (App Router, TypeScript) · Tailwind CSS v4 · Motion · Lenis smooth scroll.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev          # http://localhost:3000
+pnpm build && pnpm start
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Where things live
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| What | File |
+| --- | --- |
+| Company facts, stats, contact details, process steps, credentials | `src/content/site.ts` |
+| Services | `src/content/services.ts` |
+| Projects (text) | `src/content/projects.ts` |
+| Leadership team | `src/content/team.ts` |
+| Project photos | `src/assets/projects/<slug>/NN.jpg` (`01.jpg` = cover) |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Adding or changing project photos
+1. Drop JPGs (≤1600px long edge, ~quality 65; don't upscale) into `src/assets/projects/<slug>/`.
+2. Run `pnpm gen:images` to regenerate `src/content/project-images.ts`.
+3. For a new project, add an entry with the same `slug` in `src/content/projects.ts`.
 
-## Learn More
+### Company profile PDF
+Served from `public/downloads/herculaneum-company-profile-2026.pdf` (compressed copy of the 2026 profile).
+Replace the file to update it, and adjust `site.profilePdf` in `src/content/site.ts` if the name or size changes.
 
-To learn more about Next.js, take a look at the following resources:
+### Social share images
+Generated at build time by `src/app/opengraph-image.tsx` (site-wide) and
+`src/app/projects/[slug]/opengraph-image.tsx` (one per project, using its `01.jpg`). Shared renderer: `src/lib/og.tsx`.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## SEO (Uganda)
+- Page titles/descriptions: `pageMeta()` in `src/lib/meta.ts`; service SEO copy in `src/content/services.ts`.
+- Structured data (GeneralContractor/LocalBusiness, WebSite, Service, FAQPage, BreadcrumbList): `src/lib/schema.tsx`.
+- Local settings (Kampala geo tags, areas served, keywords) and FAQs: `seo` / `faqs` in `src/content/site.ts`.
+- Bump `site.contentUpdated` when content changes (sitemap `lastmod`).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Production env vars:
+```
+NEXT_PUBLIC_SITE_URL=https://herculaneum.co.ug   # canonical URLs, sitemap, share images
+GOOGLE_SITE_VERIFICATION=...                     # Search Console HTML-tag token
+```
 
-## Deploy on Vercel
+## Contact form
+Uses a server action (`src/app/contact/actions.ts`) that sends through [Resend](https://resend.com).
+Set these env vars in production:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+RESEND_API_KEY=...
+CONTACT_TO=info@herculaneum.co.ug
+CONTACT_FROM="Herculaneum Website <web@herculaneum.co.ug>"
+```
+Without `RESEND_API_KEY` the form shows a friendly "please email/call us" message instead.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Outstanding content (search the code for `TODO(client)`)
+- Real domain (`site.url`) and company email address
+- Client names, contract values, durations and confirmed years/locations per project
+- Official spelling of the Balikuddembe church name; spelling of "Linday"
+- Team headshots (cards currently show initials)
+- Confirm the WhatsApp number and which material lines are supplied
