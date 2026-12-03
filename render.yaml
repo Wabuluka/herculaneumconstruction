@@ -1,0 +1,30 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: herculaneum-website
+    runtime: node
+    region: frankfurt # closest Render region to East Africa
+    plan: free # free instances sleep after 15 min idle; use "starter" for an always-on site
+    branch: main
+    buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm build
+    startCommand: pnpm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NEXT_TELEMETRY_DISABLED
+        value: "1"
+      # Canonical URL for sitemap, canonical tags and share images. Inlined at build time,
+      # so redeploy after changing it.
+      - key: NEXT_PUBLIC_SITE_URL
+        sync: false
+      - key: GOOGLE_SITE_VERIFICATION
+        sync: false
+      # Contact form (Resend). Without RESEND_API_KEY the form asks visitors to email/call instead.
+      - key: RESEND_API_KEY
+        sync: false
+      - key: CONTACT_TO
+        sync: false
+      - key: CONTACT_FROM
+        sync: false
