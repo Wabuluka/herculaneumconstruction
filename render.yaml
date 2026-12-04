@@ -4,7 +4,7 @@ services:
     name: herculaneum-website
     runtime: node
     region: frankfurt # closest Render region to East Africa
-    plan: free # free instances sleep after 15 min idle; use "starter" for an always-on site
+    plan: starter # always on (free instances sleep after 15 min idle)
     branch: main
     buildCommand: corepack enable && pnpm install --frozen-lockfile && pnpm build
     startCommand: pnpm start
