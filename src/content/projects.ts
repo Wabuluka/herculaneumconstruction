@@ -65,7 +65,7 @@ const projectList: Project[] = [
   },
   {
     slug: "sheraton",
-    beforeAfter: { before: 10, after: 3, beforeLabel: "Tiling", afterLabel: "Terrace" },
+    beforeAfter: { before: 4, after: 0, beforeLabel: "Tiling", afterLabel: "Terrace" },
     title: "Sheraton Hotel Main Renovation Works",
     shortTitle: "Sheraton Kampala",
     sector: "Hospitality",
@@ -182,7 +182,7 @@ const projectList: Project[] = [
   },
   {
     slug: "lubowa",
-    beforeAfter: { before: 8, after: 0, beforeLabel: "Earthworks", afterLabel: "Walls up" },
+    beforeAfter: { before: 5, after: 0, beforeLabel: "Earthworks", afterLabel: "Walls up" },
     title: "Residential House Construction in Lubowa",
     shortTitle: "Lubowa Residence",
     sector: "Residential",

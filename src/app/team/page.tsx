@@ -32,7 +32,7 @@ function initials(name: string) {
 }
 
 export default function TeamPage() {
-  const sheraton = getProject("sheraton")!;
+  const lagos = getProject("lagos-toilets")!;
   const lubowa = getProject("lubowa")!;
 
   return (
@@ -82,10 +82,10 @@ export default function TeamPage() {
         <Container className="grid gap-14 lg:grid-cols-2 lg:items-center">
           <div className="relative">
             <Reveal className="relative aspect-4/5 overflow-hidden rounded-4xl sm:w-4/5">
-              <Image src={sheraton.images[9]} alt="Herculaneum technicians tiling a hotel bathroom" placeholder="blur" sizes="(min-width: 1024px) 40vw, 80vw" className="size-full object-cover" />
+              <Image src={lagos.images[9]} alt="Herculaneum crew in hard hats and hi-vis working in a trench" placeholder="blur" sizes="(min-width: 1024px) 40vw, 80vw" className="size-full object-cover" />
             </Reveal>
             <Reveal delay={0.2} className="absolute right-0 -bottom-10 aspect-square w-1/2 overflow-hidden rounded-4xl border-8 border-concrete-50 sm:-bottom-6">
-              <Image src={lubowa.images[2]} alt="Site team meeting on the Lubowa project" placeholder="blur" sizes="30vw" className="size-full object-cover" />
+              <Image src={lubowa.images[5]} alt="Lubowa crew member in full PPE compacting a trench" placeholder="blur" sizes="30vw" className="size-full object-cover" />
             </Reveal>
           </div>
           <div className="mt-10 lg:mt-0">

@@ -22,7 +22,7 @@ const pillarIcons = [HardHat, ShieldCheck, Leaf, ClipboardList, TrendingUp, Tria
 export default function AboutPage() {
   const church = getProject("balikudembe-church")!;
   const lubowa = getProject("lubowa")!;
-  const sheraton = getProject("sheraton")!;
+  const lagos = getProject("lagos-toilets")!;
 
   return (
     <>
@@ -51,10 +51,10 @@ export default function AboutPage() {
               />
             </WipeReveal>
             <WipeReveal delay={0.15} className="aspect-square rounded-4xl">
-              <Image src={lubowa.images[2]} alt="Herculaneum site team meeting" placeholder="blur" sizes="25vw" className="size-full object-cover" />
+              <Image src={lubowa.images[2]} alt="Herculaneum crew in hard hats and hi-vis fixing pool reinforcement" placeholder="blur" sizes="25vw" className="size-full object-cover" />
             </WipeReveal>
             <WipeReveal delay={0.3} className="aspect-square rounded-4xl">
-              <Image src={sheraton.images[5]} alt="Herculaneum crew member in branded hi-vis vest" placeholder="blur" sizes="25vw" className="size-full object-cover" />
+              <Image src={lagos.images[8]} alt="Herculaneum crew in hard hats and hi-vis setting out foundations" placeholder="blur" sizes="25vw" className="size-full object-cover" />
             </WipeReveal>
           </div>
           <div>

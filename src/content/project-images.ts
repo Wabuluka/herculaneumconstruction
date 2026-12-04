@@ -44,21 +44,12 @@ import lubowa_04 from "@/assets/projects/lubowa/04.jpg";
 import lubowa_05 from "@/assets/projects/lubowa/05.jpg";
 import lubowa_06 from "@/assets/projects/lubowa/06.jpg";
 import lubowa_07 from "@/assets/projects/lubowa/07.jpg";
-import lubowa_08 from "@/assets/projects/lubowa/08.jpg";
-import lubowa_09 from "@/assets/projects/lubowa/09.jpg";
-import lubowa_10 from "@/assets/projects/lubowa/10.jpg";
 import sheraton_01 from "@/assets/projects/sheraton/01.jpg";
 import sheraton_02 from "@/assets/projects/sheraton/02.jpg";
 import sheraton_03 from "@/assets/projects/sheraton/03.jpg";
 import sheraton_04 from "@/assets/projects/sheraton/04.jpg";
 import sheraton_05 from "@/assets/projects/sheraton/05.jpg";
 import sheraton_06 from "@/assets/projects/sheraton/06.jpg";
-import sheraton_07 from "@/assets/projects/sheraton/07.jpg";
-import sheraton_08 from "@/assets/projects/sheraton/08.jpg";
-import sheraton_09 from "@/assets/projects/sheraton/09.jpg";
-import sheraton_10 from "@/assets/projects/sheraton/10.jpg";
-import sheraton_11 from "@/assets/projects/sheraton/11.jpg";
-import sheraton_12 from "@/assets/projects/sheraton/12.jpg";
 import uhtti_01 from "@/assets/projects/uhtti/01.jpg";
 import uhtti_02 from "@/assets/projects/uhtti/02.jpg";
 import uhtti_03 from "@/assets/projects/uhtti/03.jpg";
@@ -77,7 +68,7 @@ export const projectImages: Record<string, StaticImageData[]> = {
   "balikudembe-church": [balikudembeChurch_01, balikudembeChurch_02, balikudembeChurch_03, balikudembeChurch_04, balikudembeChurch_05, balikudembeChurch_06, balikudembeChurch_07, balikudembeChurch_08, balikudembeChurch_09, balikudembeChurch_10, balikudembeChurch_11, balikudembeChurch_12],
   "guardian-health": [guardianHealth_01, guardianHealth_02, guardianHealth_03, guardianHealth_04, guardianHealth_05, guardianHealth_06, guardianHealth_07, guardianHealth_08, guardianHealth_09, guardianHealth_10, guardianHealth_11, guardianHealth_12],
   "lagos-toilets": [lagosToilets_01, lagosToilets_02, lagosToilets_03, lagosToilets_04, lagosToilets_05, lagosToilets_06, lagosToilets_07, lagosToilets_08, lagosToilets_09, lagosToilets_10, lagosToilets_11, lagosToilets_12],
-  "lubowa": [lubowa_01, lubowa_02, lubowa_03, lubowa_04, lubowa_05, lubowa_06, lubowa_07, lubowa_08, lubowa_09, lubowa_10],
-  "sheraton": [sheraton_01, sheraton_02, sheraton_03, sheraton_04, sheraton_05, sheraton_06, sheraton_07, sheraton_08, sheraton_09, sheraton_10, sheraton_11, sheraton_12],
+  "lubowa": [lubowa_01, lubowa_02, lubowa_03, lubowa_04, lubowa_05, lubowa_06, lubowa_07],
+  "sheraton": [sheraton_01, sheraton_02, sheraton_03, sheraton_04, sheraton_05, sheraton_06],
   "uhtti": [uhtti_01, uhtti_02, uhtti_03, uhtti_04, uhtti_05, uhtti_06, uhtti_07, uhtti_08, uhtti_09, uhtti_10, uhtti_11, uhtti_12, uhtti_13],
 };
