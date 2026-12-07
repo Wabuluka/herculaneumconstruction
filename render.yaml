@@ -21,6 +21,11 @@ services:
         sync: false
       - key: GOOGLE_SITE_VERIFICATION
         sync: false
+      - key: BING_SITE_VERIFICATION
+        sync: false
+      # Google Analytics 4 measurement ID (G-XXXXXXX). Inlined at build time; analytics stay off when unset.
+      - key: NEXT_PUBLIC_GA_ID
+        sync: false
       # Contact form (Resend). Without RESEND_API_KEY the form asks visitors to email/call instead.
       - key: RESEND_API_KEY
         sync: false

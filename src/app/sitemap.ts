@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { projects } from "@/content/projects";
 import { services } from "@/content/services";
+import { guides } from "@/content/guides";
 import { site } from "@/content/site";
 
 const abs = (path: string) => `${site.url}${path}`;
@@ -15,6 +16,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: abs("/about"), priority: 0.8, changeFrequency: "yearly", lastModified },
     { url: abs("/contact"), priority: 0.8, changeFrequency: "yearly", lastModified },
     { url: abs("/team"), priority: 0.6, changeFrequency: "yearly", lastModified },
+    { url: abs("/guides"), priority: 0.8, changeFrequency: "weekly", lastModified },
+    { url: abs("/build-from-abroad"), priority: 0.9, changeFrequency: "monthly", lastModified },
   ];
 
   const servicePages: MetadataRoute.Sitemap = services.map((s) => ({
@@ -33,5 +36,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: p.images.map((img) => abs(img.src)),
   }));
 
-  return [...pages, ...servicePages, ...projectPages];
+  const guidePages: MetadataRoute.Sitemap = guides.map((g) => ({
+    url: abs(`/guides/${g.slug}`),
+    priority: 0.8,
+    changeFrequency: "monthly",
+    lastModified: g.updated,
+    images: [abs(g.image.src)],
+  }));
+
+  return [...pages, ...servicePages, ...guidePages, ...projectPages];
 }

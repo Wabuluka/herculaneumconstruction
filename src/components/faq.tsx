@@ -8,7 +8,7 @@ export function Faq({ items }: { items: readonly { q: string; a: string }[] }) {
         <details key={f.q} className="group py-5" open={i === 0}>
           <summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-lg font-semibold [&::-webkit-details-marker]:hidden">
             <h3 className="font-display text-xl">{f.q}</h3>
-            <span className="bg-caution-400 text-navy-900 grid size-9 shrink-0 place-items-center rounded-full transition-transform duration-300 group-open:rotate-45">
+            <span className="bg-gold-400 text-navy-900 grid size-9 shrink-0 place-items-center rounded-full transition-transform duration-300 group-open:rotate-45">
               <Plus className="size-5" aria-hidden />
             </span>
           </summary>

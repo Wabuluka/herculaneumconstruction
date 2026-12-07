@@ -1,4 +1,5 @@
-import { faqs, seo, site } from "@/content/site";
+import { faqs, profiles, seo, site } from "@/content/site";
+import type { Guide } from "@/content/guides";
 import { services } from "@/content/services";
 import type { ProjectWithImages } from "@/content/projects";
 
@@ -45,7 +46,7 @@ export function organizationSchema() {
       streetAddress: "1st Floor, Kyengo Building, Nalukolongo",
       addressLocality: "Kampala",
       addressRegion: "Central Region",
-      postOfficeBoxNumber: "980",
+      postOfficeBoxNumber: "141470",
       addressCountry: "UG",
     },
     hasMap: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.contact.mapQuery)}`,
@@ -67,8 +68,7 @@ export function organizationSchema() {
       })),
     },
     employee: [{ "@type": "Person", name: site.director.name, jobTitle: site.director.role }],
-    // TODO(client): add social profiles / Google Business Profile URL here.
-    sameAs: [] as string[],
+    sameAs: profiles,
   };
 }
 
@@ -142,5 +142,25 @@ export function projectSchema(p: ProjectWithImages) {
     locationCreated: { "@type": "Place", name: p.location, address: { "@type": "PostalAddress", addressCountry: "UG" } },
     ...(p.year ? { temporalCoverage: p.year.replace(/\s*–\s*/, "/") } : {}),
     creator: { "@id": ORG_ID },
+  };
+}
+
+export function articleSchema(g: Guide) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": abs(`/guides/${g.slug}#article`),
+    headline: g.title,
+    description: g.description,
+    url: abs(`/guides/${g.slug}`),
+    mainEntityOfPage: abs(`/guides/${g.slug}`),
+    image: [abs(g.image.src)],
+    datePublished: g.published,
+    dateModified: g.updated,
+    inLanguage: "en-UG",
+    articleSection: g.category,
+    author: { "@id": ORG_ID },
+    publisher: { "@id": ORG_ID },
+    about: { "@type": "Place", name: "Uganda" },
   };
 }

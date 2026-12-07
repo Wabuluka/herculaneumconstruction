@@ -36,11 +36,19 @@ Generated at build time by `src/app/opengraph-image.tsx` (site-wide) and
 - Structured data (GeneralContractor/LocalBusiness, WebSite, Service, FAQPage, BreadcrumbList): `src/lib/schema.tsx`.
 - Local settings (Kampala geo tags, areas served, keywords) and FAQs: `seo` / `faqs` in `src/content/site.ts`.
 - Bump `site.contentUpdated` when content changes (sitemap `lastmod`).
+- Guides (`/guides/<slug>`, Article + FAQ schema): `src/content/guides.ts`. Add one or two a month; set `services` so
+  they link to and from the matching service pages. Don't publish prices until the client confirms them.
+- Diaspora landing page: `src/app/build-from-abroad/page.tsx`.
+- Google Business Profile / social URLs: `profiles` in `src/content/site.ts` (feeds schema `sameAs`).
+- Analytics: set `NEXT_PUBLIC_GA_ID` to turn on GA4. WhatsApp, phone and email clicks are sent as `contact_click`
+  (mark it as a key event in GA4) and profile downloads as `file_download` (`src/components/analytics.tsx`).
 
 Production env vars:
 ```
 NEXT_PUBLIC_SITE_URL=https://herculaneum.co.ug   # canonical URLs, sitemap, share images
 GOOGLE_SITE_VERIFICATION=...                     # Search Console HTML-tag token
+BING_SITE_VERIFICATION=...                       # Bing Webmaster Tools meta-tag token
+NEXT_PUBLIC_GA_ID=G-XXXXXXX                      # optional, Google Analytics 4
 ```
 
 ## Contact form

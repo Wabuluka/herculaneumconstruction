@@ -26,8 +26,8 @@ export function HomeHero({ photos }: { photos: Photo[] }) {
   return (
     <section className="bg-graph relative overflow-hidden pt-32 pb-16 sm:pt-40 lg:flex lg:min-h-[min(100dvh,60rem)] lg:items-center lg:pb-24">
       {/* soft colour blobs */}
-      <div aria-hidden className="bg-caution-400/30 pointer-events-none absolute top-24 -left-40 size-[30rem] rounded-full blur-3xl" />
-      <div aria-hidden className="bg-hivis-500/20 pointer-events-none absolute -right-40 bottom-0 size-[34rem] rounded-full blur-3xl" />
+      <div aria-hidden className="bg-gold-400/30 pointer-events-none absolute top-24 -left-40 size-[30rem] rounded-full blur-3xl" />
+      <div aria-hidden className="bg-gold-400/20 pointer-events-none absolute -right-40 bottom-0 size-[34rem] rounded-full blur-3xl" />
 
       <Container className="relative grid items-center gap-14 lg:grid-cols-[1.15fr_1fr]">
         <div>
@@ -37,7 +37,7 @@ export function HomeHero({ photos }: { photos: Photo[] }) {
             transition={{ duration: 0.6 }}
             className="border-navy-900/10 inline-flex items-center gap-3 rounded-full border bg-white/80 py-1.5 pr-4 pl-1.5 text-sm font-medium shadow-sm backdrop-blur"
           >
-            <span className="bg-navy-900 text-caution-400 rounded-full px-2.5 py-1 font-mono text-[11px] font-bold tracking-widest uppercase">
+            <span className="bg-navy-900 text-gold-400 rounded-full px-2.5 py-1 font-mono text-[11px] font-bold tracking-widest uppercase">
               Est. 2018
             </span>
             Kampala, Uganda · PPDA Registered
@@ -58,7 +58,7 @@ export function HomeHero({ photos }: { photos: Photo[] }) {
                 <motion.span
                   key={words[i]}
                   aria-hidden
-                  className="text-hivis-500 absolute inset-x-0 top-0 block"
+                  className="text-gold-600 absolute inset-x-0 top-0 block"
                   initial={{ y: "100%", rotate: 4 }}
                   animate={{ y: "0%", rotate: 0 }}
                   exit={{ y: "-100%", rotate: -4 }}
@@ -79,7 +79,7 @@ export function HomeHero({ photos }: { photos: Photo[] }) {
                 aria-hidden
                 viewBox="0 0 300 20"
                 preserveAspectRatio="none"
-                className="text-caution-400 absolute -bottom-1 left-0 -z-10 h-[0.32em] w-full"
+                className="text-gold-400 absolute -bottom-1 left-0 -z-10 h-[0.32em] w-full"
               >
                 <motion.path
                   d="M2 14 C 80 4, 200 4, 298 12"
@@ -139,7 +139,7 @@ function PhotoStack({ photos }: { photos: Photo[] }) {
   return (
     <div className="relative mx-auto aspect-square w-full max-w-[34rem]">
       <Stamp text="PPDA registered · Est. 2018" className="text-navy-900 absolute -top-8 -right-2 z-30 hidden size-36 rounded-full bg-white/80 shadow-lg backdrop-blur sm:grid">
-        <LogoMark className="text-hivis-500 w-14" />
+        <LogoMark className="text-gold-600 w-14" />
       </Stamp>
 
       {photos.slice(0, 3).map((p, idx) => {
@@ -160,7 +160,7 @@ function PhotoStack({ photos }: { photos: Photo[] }) {
             style={{ left: l.x, top: l.y, zIndex: top === idx ? 10 : l.z }}
             className="absolute w-[68%] cursor-grab touch-none rounded-2xl bg-white p-2.5 pb-10 shadow-[0_30px_60px_-20px_rgb(27_28_63/0.45)] sm:p-3 sm:pb-12"
           >
-            <span aria-hidden className="bg-caution-400/80 absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3" />
+            <span aria-hidden className="bg-gold-400/80 absolute -top-3 left-1/2 h-6 w-24 -translate-x-1/2 -rotate-3" />
             <div className="relative aspect-4/3 overflow-hidden rounded-xl">
               <Image
                 src={p.src}

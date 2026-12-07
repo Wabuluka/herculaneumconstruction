@@ -63,7 +63,7 @@ export function Gallery({ images, title }: { images: StaticImageData[]; title: s
                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                 className="h-auto w-full transition-transform duration-700 group-hover:scale-105"
               />
-              <span className="bg-caution-400 text-navy-900 absolute top-3 left-3 rounded-full px-2.5 py-1 font-mono text-[11px] font-bold opacity-0 transition-opacity group-hover:opacity-100">
+              <span className="bg-gold-400 text-navy-900 absolute top-3 left-3 rounded-full px-2.5 py-1 font-mono text-[11px] font-bold opacity-0 transition-opacity group-hover:opacity-100">
                 {String(i + 1).padStart(2, "0")}
               </span>
             </button>
@@ -110,7 +110,7 @@ export function Gallery({ images, title }: { images: StaticImageData[]; title: s
               type="button"
               aria-label="Close"
               onClick={() => setOpen(null)}
-              className="bg-caution-400 text-navy-900 absolute top-4 right-4 grid size-12 place-items-center rounded-full"
+              className="bg-gold-400 text-navy-900 absolute top-4 right-4 grid size-12 place-items-center rounded-full"
             >
               <X className="size-5" />
             </button>
@@ -124,7 +124,7 @@ export function Gallery({ images, title }: { images: StaticImageData[]; title: s
                   go(d === "prev" ? -1 : 1);
                 }}
                 className={clsx(
-                  "hover:bg-caution-400 hover:text-navy-900 absolute bottom-6 grid size-14 place-items-center rounded-full bg-white/10 text-white transition-colors sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2",
+                  "hover:bg-gold-400 hover:text-navy-900 absolute bottom-6 grid size-14 place-items-center rounded-full bg-white/10 text-white transition-colors sm:top-1/2 sm:bottom-auto sm:-translate-y-1/2",
                   d === "prev" ? "left-6" : "right-6",
                 )}
               >

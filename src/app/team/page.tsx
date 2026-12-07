@@ -18,8 +18,8 @@ export const metadata: Metadata = pageMeta({
 
 const cardTones = [
   "bg-navy-900 text-white",
-  "bg-caution-400 text-navy-900",
-  "bg-hivis-500 text-white",
+  "bg-gold-400 text-navy-900",
+  "bg-gold-400 text-navy-900",
   "bg-white text-navy-900",
 ];
 const tilts = ["sm:-rotate-2", "sm:rotate-1", "sm:-rotate-1", "sm:rotate-2"];
@@ -91,11 +91,11 @@ export default function TeamPage() {
           <div className="mt-10 lg:mt-0">
             <Eyebrow index="02">Our crew</Eyebrow>
             <h2 id="crew" className="font-display mt-5 text-5xl leading-[0.95] font-extrabold tracking-tight">
-              Skilled hands. <span className="text-hivis-500">Safety-first heads.</span>
+              Skilled hands. <span className="text-gold-600">Safety-first heads.</span>
             </h2>
             <ul className="mt-10 space-y-6">
               {capabilities.map((c, i) => (
-                <Reveal as="li" key={c.title} delay={i * 0.06} className="border-navy-900/10 border-l-4 border-l-caution-400 pl-5">
+                <Reveal as="li" key={c.title} delay={i * 0.06} className="border-navy-900/10 border-l-4 border-l-gold-400 pl-5">
                   <h3 className="font-display text-xl font-bold">{c.title}</h3>
                   <p className="text-navy-900/65 mt-1">{c.body}</p>
                 </Reveal>

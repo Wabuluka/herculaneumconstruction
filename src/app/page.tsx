@@ -65,7 +65,7 @@ export default function Home() {
             {stats.map((s, i) => (
               <Reveal key={s.label} delay={i * 0.08} className="group bg-concrete-50 relative p-8 transition-colors hover:bg-white">
                 <Dimension label={`0${i + 1}`} className="text-navy-900/30" />
-                <dd className="font-display text-navy-900 group-hover:text-hivis-500 mt-6 text-6xl font-extrabold tracking-tight transition-colors lg:text-[4.2rem]">
+                <dd className="font-display text-navy-900 group-hover:text-gold-600 mt-6 text-6xl font-extrabold tracking-tight transition-colors lg:text-[4.2rem]">
                   <Counter value={s.value} prefix={s.prefix} suffix={s.suffix} />
                 </dd>
                 <dt className="text-navy-900/60 mt-2 font-medium">{s.label}</dt>
@@ -156,7 +156,7 @@ export default function Home() {
                 <p className="text-gold-400 font-mono text-xs tracking-widest uppercase">{site.director.role}</p>
               </div>
             </div>
-            <Stamp text="Building lasting value" className="bg-caution-400 text-navy-900 absolute -top-8 -right-6 size-32 rounded-full">
+            <Stamp text="Building lasting value" className="bg-gold-400 text-navy-900 absolute -top-8 -right-6 size-32 rounded-full">
               <Quote className="size-8" aria-hidden />
             </Stamp>
           </Reveal>
@@ -166,9 +166,9 @@ export default function Home() {
               Director’s message
             </h2>
             <blockquote className="font-display text-navy-900 mt-6 text-4xl leading-[1.05] font-bold tracking-tight text-balance sm:text-5xl">
-              <span className="text-hivis-500">“</span>
+              <span className="text-gold-600">“</span>
               <WordPop text={site.director.pullQuote} />
-              <span className="text-hivis-500">”</span>
+              <span className="text-gold-600">”</span>
             </blockquote>
             <Reveal delay={0.2}>
               <p className="text-navy-900/70 mt-8 max-w-xl text-lg">{site.director.message[1]}</p>
@@ -187,7 +187,7 @@ export default function Home() {
         <Container>
           <div className="flex flex-wrap items-center justify-between gap-6">
             <h2 id="cred-heading" className="font-display text-3xl font-bold sm:text-4xl">
-              Registered. Compliant. <span className="text-caution-400">Ready to tender.</span>
+              Registered. Compliant. <span className="text-gold-400">Ready to tender.</span>
             </h2>
             <div className="flex items-center gap-5">
               <ProfileDownload />
@@ -197,7 +197,7 @@ export default function Home() {
           <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {credentials.map((c, i) => (
               <Reveal as="li" key={c.title} delay={i * 0.08} className="rounded-2xl border border-white/10 bg-white/4 p-6">
-                <BadgeCheck className="text-caution-400 size-7" aria-hidden />
+                <BadgeCheck className="text-gold-400 size-7" aria-hidden />
                 <p className="mt-4 font-semibold">{c.title}</p>
                 <p className="mt-1 text-sm text-white/60">{c.body}</p>
               </Reveal>

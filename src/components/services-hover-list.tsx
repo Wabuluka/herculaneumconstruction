@@ -38,7 +38,7 @@ export function ServicesHoverList({ services }: { services: Service[] }) {
               data-cursor="Explore"
               className="group grid grid-cols-[auto_1fr_auto] items-center gap-4 py-7 sm:gap-8 sm:py-9"
             >
-              <span className="text-hivis-500 font-mono text-sm font-bold">0{i + 1}</span>
+              <span className="text-gold-600 font-mono text-sm font-bold">0{i + 1}</span>
               <span>
                 <span className="font-display text-navy-900 block text-3xl leading-none font-bold tracking-tight transition-transform duration-500 group-hover:translate-x-3 sm:text-5xl lg:text-6xl">
                   {s.title}
@@ -48,7 +48,7 @@ export function ServicesHoverList({ services }: { services: Service[] }) {
                   <Image src={s.image} alt="" placeholder="blur" sizes="100vw" className="size-full object-cover" />
                 </span>
               </span>
-              <span className="border-navy-900/20 group-hover:bg-navy-900 group-hover:text-caution-400 grid size-12 place-items-center rounded-full border transition-all duration-500 group-hover:rotate-45 sm:size-16">
+              <span className="border-navy-900/20 group-hover:bg-navy-900 group-hover:text-gold-400 grid size-12 place-items-center rounded-full border transition-all duration-500 group-hover:rotate-45 sm:size-16">
                 <ArrowUpRight className="size-5 sm:size-6" aria-hidden />
               </span>
             </Link>

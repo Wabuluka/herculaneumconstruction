@@ -57,12 +57,12 @@ export async function ProjectContent({ params }: Pick<PageProps<"/projects/[slug
         <Container className="relative pt-40 pb-16 sm:pb-20">
           <Link
             href="/projects"
-            className="hover:text-caution-400 inline-flex items-center gap-2 font-mono text-xs tracking-widest text-white/70 uppercase"
+            className="hover:text-gold-400 inline-flex items-center gap-2 font-mono text-xs tracking-widest text-white/70 uppercase"
           >
             <ArrowLeft className="size-4" aria-hidden /> All projects
           </Link>
           <p className="mt-6 flex flex-wrap gap-2">
-            <span className="bg-caution-400 text-navy-900 rounded-full px-3 py-1 font-mono text-[11px] font-bold tracking-widest uppercase">
+            <span className="bg-gold-400 text-navy-900 rounded-full px-3 py-1 font-mono text-[11px] font-bold tracking-widest uppercase">
               {project.sector}
             </span>
             <span className="rounded-full border border-white/25 px-3 py-1 font-mono text-[11px] font-bold tracking-widest uppercase">
@@ -93,7 +93,7 @@ export async function ProjectContent({ params }: Pick<PageProps<"/projects/[slug
             <ul className="mt-6 space-y-3">
               {project.scope.map((s, i) => (
                 <Reveal as="li" key={s} delay={i * 0.05} className="border-navy-900/10 flex gap-4 border-b pb-3 text-lg">
-                  <span className="text-hivis-500 font-mono text-sm font-bold">{String(i + 1).padStart(2, "0")}</span>
+                  <span className="text-gold-600 font-mono text-sm font-bold">{String(i + 1).padStart(2, "0")}</span>
                   {s}
                 </Reveal>
               ))}
@@ -112,7 +112,7 @@ export async function ProjectContent({ params }: Pick<PageProps<"/projects/[slug
                 ))}
               </dl>
             </div>
-            <div className="bg-caution-400 text-navy-900 mt-5 rounded-4xl p-8">
+            <div className="bg-gold-400 text-navy-900 mt-5 rounded-4xl p-8">
               <h2 className="flex items-center gap-2 font-mono text-xs font-bold tracking-[0.2em] uppercase">
                 <Sparkles className="size-4" aria-hidden /> Key achievements
               </h2>
@@ -137,7 +137,7 @@ export async function ProjectContent({ params }: Pick<PageProps<"/projects/[slug
               <div>
                 <Eyebrow index="02">Then &amp; now</Eyebrow>
                 <h2 id="then-now" className="font-display mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">
-                  Watch it <span className="text-hivis-500">rise.</span>
+                  Watch it <span className="text-gold-600">rise.</span>
                 </h2>
               </div>
               <p className="text-navy-900/50 font-mono text-sm">← drag the handle →</p>
@@ -184,10 +184,10 @@ export async function ProjectContent({ params }: Pick<PageProps<"/projects/[slug
         />
         <Container className="relative flex items-center justify-between gap-6 py-20 sm:py-28">
           <div>
-            <p className="text-caution-400 font-mono text-xs tracking-[0.2em] uppercase">Next project</p>
+            <p className="text-gold-400 font-mono text-xs tracking-[0.2em] uppercase">Next project</p>
             <p className="font-display mt-3 text-4xl font-extrabold tracking-tight sm:text-6xl">{next.title}</p>
           </div>
-          <span className="bg-caution-400 text-navy-900 grid size-16 shrink-0 place-items-center rounded-full transition-transform duration-500 group-hover:rotate-45 sm:size-24">
+          <span className="bg-gold-400 text-navy-900 grid size-16 shrink-0 place-items-center rounded-full transition-transform duration-500 group-hover:rotate-45 sm:size-24">
             <ArrowUpRight className="size-8" aria-hidden />
           </span>
         </Container>

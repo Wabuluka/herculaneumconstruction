@@ -25,11 +25,11 @@ function coverDataUrl(slug: string) {
   return `data:image/jpeg;base64,${buf.toString("base64")}`;
 }
 
-const NAVY = "#1b1c3f";
-const CAUTION = "#ffc81a";
-const HIVIS = "#ff6b1a";
+// Company-profile palette (see globals.css).
+const NAVY = "#212447";
+const AMBER = "#e5b467";
 
-function LogoSvg({ size = 96, color = CAUTION }: { size?: number; color?: string }) {
+function LogoSvg({ size = 96, color = AMBER }: { size?: number; color?: string }) {
   return (
     <svg width={size} height={(size * 800) / 1570} viewBox="60 125 1570 800">
       <path
@@ -72,7 +72,7 @@ export function renderOgCard({
               position: "absolute",
               inset: 0,
               display: "flex",
-              backgroundImage: `linear-gradient(90deg, rgba(27,28,63,0) 55%, ${NAVY} 100%)`,
+              backgroundImage: `linear-gradient(90deg, rgba(33,36,71,0) 55%, ${NAVY} 100%)`,
             }}
           />
         </div>
@@ -93,7 +93,7 @@ export function renderOgCard({
             <div
               style={{
                 display: "flex",
-                background: CAUTION,
+                background: AMBER,
                 color: NAVY,
                 borderRadius: 999,
                 padding: "8px 18px",
@@ -129,7 +129,7 @@ export function renderOgCard({
                 Est. 2018 · Kampala, Uganda · PPDA registered
               </span>
             </div>
-            <div style={{ display: "flex", width: 18, height: 18, borderRadius: 999, background: HIVIS }} />
+            <div style={{ display: "flex", width: 18, height: 18, borderRadius: 999, background: AMBER }} />
           </div>
         </div>
 
@@ -142,7 +142,7 @@ export function renderOgCard({
             bottom: 0,
             height: 16,
             display: "flex",
-            backgroundImage: `repeating-linear-gradient(-45deg, ${CAUTION} 0 16px, ${NAVY} 16px 32px)`,
+            backgroundImage: `repeating-linear-gradient(-45deg, ${AMBER} 0 16px, ${NAVY} 16px 32px)`,
           }}
         />
       </div>

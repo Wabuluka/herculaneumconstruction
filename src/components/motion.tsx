@@ -208,7 +208,7 @@ export function WipeReveal({ children, className, delay = 0 }: { children: React
         <motion.div
           aria-hidden
           data-reveal-cover
-          className="bg-caution-400 absolute inset-0 z-10 origin-right"
+          className="bg-gold-400 absolute inset-0 z-10 origin-right"
           initial={{ scaleX: 1 }}
           whileInView={{ scaleX: 0 }}
           viewport={{ once: true, margin: "-80px" }}

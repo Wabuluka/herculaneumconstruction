@@ -27,7 +27,7 @@ export function ProjectFilter({ projects, sectors }: { projects: ProjectWithImag
             {filter === s && (
               <motion.span
                 layoutId="filter-pill"
-                className="bg-caution-400 absolute inset-0 -z-10 rounded-full"
+                className="bg-gold-400 absolute inset-0 -z-10 rounded-full"
                 transition={{ type: "spring", stiffness: 400, damping: 30 }}
               />
             )}

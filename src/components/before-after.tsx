@@ -58,14 +58,14 @@ export function BeforeAfter({
       <span className="bg-navy-900/85 absolute top-4 left-4 rounded-full px-3 py-1.5 font-mono text-[11px] font-bold tracking-widest text-white uppercase backdrop-blur">
         {beforeLabel}
       </span>
-      <span className="bg-caution-400 text-navy-900 absolute top-4 right-4 rounded-full px-3 py-1.5 font-mono text-[11px] font-bold tracking-widest uppercase">
+      <span className="bg-gold-400 text-navy-900 absolute top-4 right-4 rounded-full px-3 py-1.5 font-mono text-[11px] font-bold tracking-widest uppercase">
         {afterLabel}
       </span>
 
       {/* handle */}
       <motion.div aria-hidden className="absolute inset-y-0 -ml-1.5 w-3" style={{ left }}>
         <div className="bg-caution h-full w-full shadow-[0_0_0_2px_rgb(27_28_63/0.6)]" />
-        <div className="bg-caution-400 text-navy-900 absolute top-1/2 left-1/2 grid size-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-4 border-white shadow-xl">
+        <div className="bg-gold-400 text-navy-900 absolute top-1/2 left-1/2 grid size-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-4 border-white shadow-xl">
           <ChevronsLeftRight className="size-6" />
         </div>
       </motion.div>
@@ -84,7 +84,7 @@ export function BeforeAfter({
         }}
         className="peer absolute inset-0 size-full cursor-ew-resize opacity-0"
       />
-      <div className="pointer-events-none absolute inset-0 rounded-4xl ring-4 ring-hivis-500 opacity-0 peer-focus-visible:opacity-100" />
+      <div className="pointer-events-none absolute inset-0 rounded-4xl ring-4 ring-gold-600 opacity-0 peer-focus-visible:opacity-100" />
     </div>
   );
 }

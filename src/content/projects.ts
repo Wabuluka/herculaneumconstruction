@@ -27,7 +27,7 @@ export type Project = {
   overview: string[];
   scope: string[];
   highlights: string[];
-  accent: "gold" | "hivis" | "caution";
+  accent: "gold" | "ochre" | "sand";
   flagship?: boolean;
   /** Indexes into the project's photo list for the before/after slider. */
   beforeAfter?: { before: number; after: number; beforeLabel: string; afterLabel: string };
@@ -91,7 +91,7 @@ const projectList: Project[] = [
       "Premium finishes in guest-facing areas",
       "Multiple phases across several years",
     ],
-    accent: "hivis",
+    accent: "ochre",
     flagship: true,
   },
   {
@@ -121,7 +121,7 @@ const projectList: Project[] = [
       "Night pours planned and executed safely",
       "Precise column setting-out across a large grid",
     ],
-    accent: "caution",
+    accent: "sand",
   },
   {
     slug: "lagos-toilets",
@@ -150,7 +150,7 @@ const projectList: Project[] = [
       "Foundations-to-finishes delivery",
       "Water and sewerage works delivered in-house",
     ],
-    accent: "hivis",
+    accent: "ochre",
   },
   {
     slug: "guardian-health",
@@ -207,7 +207,7 @@ const projectList: Project[] = [
       "Heavy reinforced-concrete works on a residential project",
       "Curved water-feature structures built to tight tolerances",
     ],
-    accent: "caution",
+    accent: "sand",
   },
 ];
 

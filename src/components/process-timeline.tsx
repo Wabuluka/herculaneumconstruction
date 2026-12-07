@@ -30,10 +30,10 @@ export function ProcessTimeline() {
                 How we deliver
               </Eyebrow>
               <h2 id="process-heading" className="font-display mt-5 max-w-3xl text-6xl leading-[0.95] font-extrabold tracking-tight">
-                Seven steps from <span className="text-caution-400">brief</span> to{" "}
+                Seven steps from <span className="text-gold-400">brief</span> to{" "}
                 <span className="text-gold-400">handover.</span>
               </h2>
-              <motion.p className="text-caution-400 mt-6 font-mono text-sm font-bold tracking-widest uppercase tabular-nums">
+              <motion.p className="text-gold-400 mt-6 font-mono text-sm font-bold tracking-widest uppercase tabular-nums">
                 {built}
               </motion.p>
             </div>
@@ -51,9 +51,9 @@ export function ProcessTimeline() {
             {processSteps.map((s, i) => (
               <li
                 key={s.n}
-                className="group relative w-[22rem] shrink-0 rounded-4xl border border-white/10 bg-white/4 p-8 backdrop-blur-sm transition-colors hover:border-caution-400/60 hover:bg-white/8"
+                className="group relative w-[22rem] shrink-0 rounded-4xl border border-white/10 bg-white/4 p-8 backdrop-blur-sm transition-colors hover:border-gold-400/60 hover:bg-white/8"
               >
-                <span className="font-display text-caution-400 block text-8xl leading-none font-extrabold opacity-90">
+                <span className="font-display text-gold-400 block text-8xl leading-none font-extrabold opacity-90">
                   {s.n}
                 </span>
                 <h3 className="font-display mt-8 text-3xl font-bold">{s.title}</h3>
@@ -76,14 +76,14 @@ export function ProcessTimeline() {
             How we deliver
           </Eyebrow>
           <h2 className="font-display mt-5 text-5xl leading-[0.95] font-extrabold tracking-tight">
-            Seven steps from <span className="text-caution-400">brief</span> to{" "}
+            Seven steps from <span className="text-gold-400">brief</span> to{" "}
             <span className="text-gold-400">handover.</span>
           </h2>
-          <ol className="border-caution-400/40 mt-12 space-y-8 border-l-4 pl-6">
+          <ol className="border-gold-400/40 mt-12 space-y-8 border-l-4 pl-6">
             {processSteps.map((s) => (
               <li key={s.n} className="relative">
-                <span aria-hidden className="bg-caution-400 absolute top-2 -left-[2.05rem] size-4 rounded-full" />
-                <span className="text-caution-400 font-mono text-sm font-bold">{s.n}</span>
+                <span aria-hidden className="bg-gold-400 absolute top-2 -left-[2.05rem] size-4 rounded-full" />
+                <span className="text-gold-400 font-mono text-sm font-bold">{s.n}</span>
                 <h3 className="font-display text-3xl font-bold">{s.title}</h3>
                 <p className="text-white/60">{s.body}</p>
               </li>
@@ -99,7 +99,7 @@ function Hook({ progress }: { progress: MotionValue<string> }) {
   return (
     <motion.div aria-hidden className="absolute top-2 -ml-4" style={{ left: progress }}>
       <div className="mx-auto h-8 w-0.5 bg-white/60" />
-      <svg viewBox="0 0 32 40" className="text-caution-400 w-8">
+      <svg viewBox="0 0 32 40" className="text-gold-400 w-8">
         <rect x="8" y="0" width="16" height="10" rx="2" fill="currentColor" />
         <path d="M16 10v12a7 7 0 1 1-7-7" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" />
       </svg>

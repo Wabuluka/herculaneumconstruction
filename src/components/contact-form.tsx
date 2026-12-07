@@ -24,7 +24,7 @@ export function ContactForm() {
       <motion.div
         initial={{ scale: 0.9, opacity: 0, rotate: -2 }}
         animate={{ scale: 1, opacity: 1, rotate: 0 }}
-        className="bg-caution-400 text-navy-900 rounded-4xl p-10 text-center"
+        className="bg-gold-400 text-navy-900 rounded-4xl p-10 text-center"
         role="status"
       >
         <CheckCircle2 className="mx-auto size-14" aria-hidden />
@@ -56,7 +56,7 @@ export function ContactForm() {
             id="service"
             name="service"
             defaultValue={v.service ?? ""}
-            className="border-navy-900/15 focus:border-hivis-500 h-13 w-full rounded-2xl border-2 bg-white px-4 outline-none"
+            className="border-navy-900/15 focus:border-gold-600 h-13 w-full rounded-2xl border-2 bg-white px-4 outline-none"
           >
             <option value="" disabled>
               Choose a service…
@@ -86,9 +86,9 @@ export function ContactForm() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0 }}
             role="alert"
-            className="bg-hivis-500/10 text-navy-900 flex items-start gap-3 rounded-2xl p-4 text-sm font-medium"
+            className="bg-gold-400/15 text-navy-900 flex items-start gap-3 rounded-2xl p-4 text-sm font-medium"
           >
-            <TriangleAlert className="text-hivis-500 size-5 shrink-0" aria-hidden />
+            <TriangleAlert className="text-gold-600 size-5 shrink-0" aria-hidden />
             {state.message}
           </motion.p>
         )}
@@ -97,7 +97,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={pending}
-        className="bg-hivis-500 hover:bg-navy-900 group inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 font-semibold text-white transition-all hover:-translate-y-0.5 disabled:opacity-70 sm:w-auto"
+        className="bg-gold-400 text-navy-900 hover:bg-navy-900 hover:text-white group inline-flex w-full items-center justify-center gap-2 rounded-full px-8 py-4 font-semibold transition-all hover:-translate-y-0.5 disabled:opacity-70 sm:w-auto"
       >
         {pending ? (
           <>
@@ -133,7 +133,7 @@ function Field({
 }) {
   const cls = clsx(
     "w-full rounded-2xl border-2 bg-white px-4 outline-none transition-colors placeholder:text-navy-900/35",
-    error ? "border-hivis-500" : "border-navy-900/15 focus:border-hivis-500",
+    error ? "border-gold-600" : "border-navy-900/15 focus:border-gold-600",
   );
   const describedBy = error ? `${name}-error` : undefined;
   return (
@@ -147,7 +147,7 @@ function Field({
         <input id={name} name={name} aria-invalid={!!error} aria-describedby={describedBy} className={clsx(cls, "h-13")} {...rest} />
       )}
       {error && (
-        <p id={`${name}-error`} className="text-hivis-500 mt-1.5 text-sm font-medium">
+        <p id={`${name}-error`} className="text-gold-600 mt-1.5 text-sm font-medium">
           {error}
         </p>
       )}

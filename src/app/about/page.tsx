@@ -60,7 +60,7 @@ export default function AboutPage() {
           <div>
             <Eyebrow index="01">Who we are</Eyebrow>
             <h2 className="font-display mt-5 text-5xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl">
-              Ugandan builders with <span className="text-hivis-500">big-project discipline.</span>
+              Ugandan builders with <span className="text-gold-600">big-project discipline.</span>
             </h2>
             <Reveal>
               <div className="text-navy-900/70 mt-8 space-y-5 text-lg">
@@ -94,11 +94,11 @@ export default function AboutPage() {
         <Container className="grid gap-12 lg:grid-cols-[1fr_2fr]">
           <div className="lg:sticky lg:top-32 lg:self-start">
             <Eyebrow index="02">Director’s message</Eyebrow>
-            <div className="bg-navy-900 text-caution-400 mt-6 grid size-28 place-items-center rounded-full">
+            <div className="bg-navy-900 text-gold-400 mt-6 grid size-28 place-items-center rounded-full">
               <span className="font-display text-4xl font-extrabold">SB</span>
             </div>
             <p className="font-display mt-5 text-2xl font-bold">{site.director.name}</p>
-            <p className="text-hivis-500 font-mono text-xs tracking-widest uppercase">{site.director.role}</p>
+            <p className="text-gold-600 font-mono text-xs tracking-widest uppercase">{site.director.role}</p>
           </div>
           <div>
             <h2 id="director" className="font-display text-4xl leading-[1.05] font-bold tracking-tight text-balance sm:text-5xl">
@@ -127,7 +127,7 @@ export default function AboutPage() {
             <div>
               <Eyebrow index="03">Safety, quality &amp; sustainability</Eyebrow>
               <h2 id="safety" className="font-display mt-5 text-5xl leading-[0.95] font-extrabold tracking-tight sm:text-6xl">
-                Everyone goes home <span className="bg-caution-400 px-2">safe.</span>
+                Everyone goes home <span className="bg-gold-400 px-2">safe.</span>
               </h2>
             </div>
             <p className="text-navy-900/70 text-lg">
@@ -145,7 +145,7 @@ export default function AboutPage() {
                   delay={(i % 3) * 0.08}
                   className="group border-navy-900/10 hover:border-navy-900 relative overflow-hidden rounded-4xl border bg-white p-8 transition-all duration-500 hover:-translate-y-1 hover:-rotate-1 hover:shadow-xl"
                 >
-                  <span className="bg-caution-400 text-navy-900 group-hover:bg-hivis-500 grid size-14 place-items-center rounded-2xl transition-colors group-hover:text-white">
+                  <span className="bg-gold-400 text-navy-900 group-hover:bg-navy-900 grid size-14 place-items-center rounded-2xl transition-colors group-hover:text-gold-400">
                     <Icon className="size-7" aria-hidden />
                   </span>
                   <h3 className="font-display mt-6 text-2xl font-bold">{p.title}</h3>
@@ -170,7 +170,7 @@ export default function AboutPage() {
           <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {credentials.map((c) => (
               <li key={c.title} className="rounded-2xl bg-white/6 p-6">
-                <p className="text-caution-400 font-display text-xl font-bold">{c.title}</p>
+                <p className="text-gold-400 font-display text-xl font-bold">{c.title}</p>
                 <p className="mt-2 text-sm text-white/65">{c.body}</p>
               </li>
             ))}

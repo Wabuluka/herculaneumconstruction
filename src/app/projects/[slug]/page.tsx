@@ -39,7 +39,7 @@ function ProjectSkeleton() {
         <div className="mx-auto w-full max-w-7xl px-5 pt-40 pb-16 sm:px-8 sm:pb-20">
           <div className="h-4 w-28 animate-pulse rounded-full bg-white/15" />
           <div className="mt-6 flex gap-2">
-            <div className="bg-caution-400/60 h-6 w-24 animate-pulse rounded-full" />
+            <div className="bg-gold-400/60 h-6 w-24 animate-pulse rounded-full" />
             <div className="h-6 w-24 animate-pulse rounded-full bg-white/15" />
           </div>
           <div className="mt-6 h-16 w-full max-w-3xl animate-pulse rounded-2xl bg-white/15 sm:h-24" />

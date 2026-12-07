@@ -24,11 +24,16 @@ export function Footer() {
           <ul className="mt-5 space-y-2.5">
             {nav.map((n) => (
               <li key={n.href}>
-                <Link href={n.href} className="hover:text-caution-400 text-white/80 transition-colors">
+                <Link href={n.href} className="hover:text-gold-400 text-white/80 transition-colors">
                   {n.label}
                 </Link>
               </li>
             ))}
+            <li>
+              <Link href="/build-from-abroad" className="hover:text-gold-400 text-white/80 transition-colors">
+                Building from abroad
+              </Link>
+            </li>
           </ul>
         </div>
 
@@ -37,7 +42,7 @@ export function Footer() {
           <ul className="mt-5 space-y-2.5">
             {services.map((s) => (
               <li key={s.slug}>
-                <Link href={`/services/${s.slug}`} className="hover:text-caution-400 text-white/80 transition-colors">
+                <Link href={`/services/${s.slug}`} className="hover:text-gold-400 text-white/80 transition-colors">
                   {s.title}
                 </Link>
               </li>
@@ -49,7 +54,7 @@ export function Footer() {
           <h2 className="text-gold-400 font-mono text-xs tracking-[0.2em] uppercase">Site office</h2>
           <ul className="mt-5 space-y-4 text-sm text-white/80">
             <li className="flex gap-3">
-              <MapPin className="text-caution-400 mt-0.5 size-4 shrink-0" aria-hidden />
+              <MapPin className="text-gold-400 mt-0.5 size-4 shrink-0" aria-hidden />
               <span>
                 {site.contact.addressLines.map((l) => (
                   <span key={l} className="block">
@@ -60,18 +65,18 @@ export function Footer() {
               </span>
             </li>
             <li className="flex gap-3">
-              <Phone className="text-caution-400 mt-0.5 size-4 shrink-0" aria-hidden />
+              <Phone className="text-gold-400 mt-0.5 size-4 shrink-0" aria-hidden />
               <span>
                 {site.contact.phones.map((p) => (
-                  <a key={p} href={`tel:${p.replace(/\s/g, "")}`} className="hover:text-caution-400 block">
+                  <a key={p} href={`tel:${p.replace(/\s/g, "")}`} className="hover:text-gold-400 block">
                     {p}
                   </a>
                 ))}
               </span>
             </li>
             <li className="flex gap-3">
-              <Mail className="text-caution-400 mt-0.5 size-4 shrink-0" aria-hidden />
-              <a href={`mailto:${site.contact.email}`} className="hover:text-caution-400 break-all">
+              <Mail className="text-gold-400 mt-0.5 size-4 shrink-0" aria-hidden />
+              <a href={`mailto:${site.contact.email}`} className="hover:text-gold-400 break-all">
                 {site.contact.email}
               </a>
             </li>

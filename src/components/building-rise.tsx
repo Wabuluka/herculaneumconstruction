@@ -24,7 +24,7 @@ export function BuildingRise({ progress, className }: { progress: MotionValue<nu
 
       {/* 1 Understand: survey pegs */}
       <Stage progress={progress} i={0}>
-        <g className="text-caution-400" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
+        <g className="text-gold-400" stroke="currentColor" strokeWidth="3" strokeLinecap="round">
           <path d="M60 320v-34M268 320v-34" />
           <path d="M60 286l14 6-14 6M268 286l14 6-14 6" fill="currentColor" />
           <path d="M60 300H268" strokeDasharray="4 6" strokeWidth="2" />
@@ -51,7 +51,7 @@ export function BuildingRise({ progress, className }: { progress: MotionValue<nu
               width="26"
               height="28"
               rx="2"
-              className={(w + f) % 3 === 0 ? "fill-caution-400" : "fill-white/20"}
+              className={(w + f) % 3 === 0 ? "fill-gold-400" : "fill-white/20"}
             />
           ))}
         </Stage>
@@ -59,14 +59,14 @@ export function BuildingRise({ progress, className }: { progress: MotionValue<nu
 
       {/* 6 Complete: roof */}
       <Stage progress={progress} i={5}>
-        <path d="M50 120L164 70L278 120Z" className="fill-hivis-500 stroke-white" strokeWidth="2" strokeLinejoin="round" />
+        <path d="M50 120L164 70L278 120Z" className="fill-gold-400 stroke-white" strokeWidth="2" strokeLinejoin="round" />
       </Stage>
 
       {/* 7 Support: flag + sparkle */}
       <Stage progress={progress} i={6}>
         <path d="M164 70V30" className="stroke-white" strokeWidth="3" strokeLinecap="round" />
-        <path d="M164 30h28l-8 9 8 9h-28z" className="fill-caution-400" />
-        <g className="stroke-caution-400" strokeWidth="3" strokeLinecap="round">
+        <path d="M164 30h28l-8 9 8 9h-28z" className="fill-gold-400" />
+        <g className="stroke-gold-400" strokeWidth="3" strokeLinecap="round">
           <path d="M28 70v14M21 77h14M300 150v12M294 156h12M24 180v10M19 185h10" />
         </g>
       </Stage>
@@ -91,7 +91,7 @@ function CraneLoad({ progress }: { progress: MotionValue<number> }) {
     <motion.g style={{ x }}>
       <motion.line x1="0" y1="30" x2="0" y2={rope} className="stroke-white/60" strokeWidth="1.5" />
       <motion.g style={{ y: rope }}>
-        <rect x="-14" y="0" width="28" height="12" rx="2" className="fill-caution-400" />
+        <rect x="-14" y="0" width="28" height="12" rx="2" className="fill-gold-400" />
       </motion.g>
     </motion.g>
   );

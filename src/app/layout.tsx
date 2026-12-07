@@ -6,6 +6,7 @@ import { Footer } from "@/components/footer";
 import { ScrollProgress, SmoothScroll } from "@/components/motion";
 import { Cursor, HydrationMarker, Preloader } from "@/components/fx";
 import { WhatsAppButton } from "@/components/whatsapp-button";
+import { Analytics } from "@/components/analytics";
 import { seo, site } from "@/content/site";
 import { JsonLd, organizationSchema, websiteSchema } from "@/lib/schema";
 import { ogDefaults } from "@/lib/meta";
@@ -39,10 +40,11 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
   },
-  // Set GOOGLE_SITE_VERIFICATION (Search Console → HTML tag → content value) in production.
-  verification: process.env.GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.GOOGLE_SITE_VERIFICATION }
-    : undefined,
+  // Search Console → HTML tag → content value; Bing Webmaster Tools → Meta tag → content value.
+  verification: {
+    ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
+    ...(process.env.BING_SITE_VERIFICATION ? { other: { "msvalidate.01": process.env.BING_SITE_VERIFICATION } } : {}),
+  },
   other: {
     "geo.region": seo.region,
     "geo.placename": seo.placename,
@@ -51,7 +53,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1b1c3f",
+  themeColor: "#212447",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -75,7 +77,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-dvh flex-col">
         <a
           href="#main"
-          className="bg-caution-400 text-navy-900 sr-only z-100 rounded-full px-4 py-2 font-semibold focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
+          className="bg-gold-400 text-navy-900 sr-only z-100 rounded-full px-4 py-2 font-semibold focus:not-sr-only focus:fixed focus:top-4 focus:left-4"
         >
           Skip to content
         </a>
@@ -91,6 +93,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           </main>
           <Footer />
           <WhatsAppButton />
+          <Analytics />
         </SmoothScroll>
       </body>
     </html>

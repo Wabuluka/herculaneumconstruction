@@ -2,26 +2,27 @@
 @import "lenis/dist/lenis.css";
 
 /*
- * Herculaneum brand tokens.
- * Navy + gold come straight from the 2026 company profile.
- * Hi-vis orange and caution yellow are the "playful" site accents (site PPE colours).
+ * Herculaneum brand tokens, sampled from the 2026 company profile:
+ *   navy  #212447  covers, dark pages, headings
+ *   amber #e5b467  overline labels, step numbers, role titles, accent bars
+ *   grey  #dcdbd8  service cards
+ * gold-600 is a darker amber for text/borders on light backgrounds (5:1 on white);
+ * the profile amber itself is too light for text on white.
  */
 @theme {
-  --color-navy-950: #0f1028;
-  --color-navy-900: #1b1c3f;
-  --color-navy-800: #26285a;
-  --color-navy-700: #343774;
-  --color-gold-500: #d9a441;
-  --color-gold-400: #e6b960;
-  --color-gold-200: #f4dfae;
-  --color-hivis-500: #ff6b1a;
-  --color-hivis-400: #ff8a45;
-  --color-caution-400: #ffc81a;
-  --color-concrete-50: #f7f5f1;
-  --color-concrete-100: #efebe4;
-  --color-concrete-200: #e2ddd3;
-  --color-concrete-400: #a9a397;
-  --color-concrete-600: #6b665d;
+  --color-navy-950: #181a36;
+  --color-navy-900: #212447;
+  --color-navy-800: #2c2f5c;
+  --color-navy-700: #3a3e75;
+  --color-gold-600: #94651c;
+  --color-gold-500: #d9a352;
+  --color-gold-400: #e5b467;
+  --color-gold-200: #f5e3c2;
+  --color-concrete-50: #f8f8f6;
+  --color-concrete-100: #efeeec;
+  --color-concrete-200: #dcdbd8;
+  --color-concrete-400: #a6a5a1;
+  --color-concrete-600: #66655f;
 
   --font-sans: var(--font-inter);
   --font-display: var(--font-bricolage);
@@ -54,12 +55,12 @@
   }
 
   ::selection {
-    background: var(--color-caution-400);
+    background: var(--color-gold-400);
     color: var(--color-navy-900);
   }
 
   :focus-visible {
-    outline: 3px solid var(--color-hivis-500);
+    outline: 3px solid var(--color-gold-600);
     outline-offset: 3px;
     border-radius: 4px;
   }
@@ -88,16 +89,16 @@
 /* Faint graph-paper grid for light sections */
 @utility bg-graph {
   background-image:
-    linear-gradient(rgb(27 28 63 / 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgb(27 28 63 / 0.06) 1px, transparent 1px);
+    linear-gradient(rgb(33 36 71 / 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(33 36 71 / 0.06) 1px, transparent 1px);
   background-size: 32px 32px;
 }
 
-/* Caution-tape stripes */
+/* Hazard stripes in brand amber + navy */
 @utility bg-caution {
   background-image: repeating-linear-gradient(
     -45deg,
-    var(--color-caution-400) 0 18px,
+    var(--color-gold-400) 0 18px,
     var(--color-navy-900) 18px 36px
   );
 }

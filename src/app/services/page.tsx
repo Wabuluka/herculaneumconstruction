@@ -33,7 +33,7 @@ export default function ServicesPage() {
             <a
               key={s.slug}
               href={`#${s.slug}`}
-              className="hover:bg-caution-400 hover:text-navy-900 rounded-full border border-white/20 px-4 py-2 text-sm font-medium transition-colors"
+              className="hover:bg-gold-400 hover:text-navy-900 rounded-full border border-white/20 px-4 py-2 text-sm font-medium transition-colors"
             >
               <span className="text-gold-400 mr-2 font-mono text-xs">0{i + 1}</span>
               {s.title}
@@ -57,7 +57,7 @@ export default function ServicesPage() {
                     sizes="(min-width: 1024px) 50vw, 100vw"
                     className="size-full object-cover"
                   />
-                  <span className="bg-navy-900 text-caution-400 font-display absolute bottom-4 left-4 z-0 rounded-2xl px-4 py-2 text-5xl font-extrabold">
+                  <span className="bg-navy-900 text-gold-400 font-display absolute bottom-4 left-4 z-0 rounded-2xl px-4 py-2 text-5xl font-extrabold">
                     0{i + 1}
                   </span>
                 </WipeReveal>
@@ -72,7 +72,7 @@ export default function ServicesPage() {
                   <ul className="mt-8 grid gap-3 sm:grid-cols-2">
                     {s.items.map((item, k) => (
                       <Reveal as="li" key={item} delay={k * 0.06} className="flex items-center gap-3 rounded-xl bg-white px-4 py-3 font-medium shadow-sm">
-                        <span className="bg-caution-400 grid size-6 shrink-0 place-items-center rounded-full">
+                        <span className="bg-gold-400 grid size-6 shrink-0 place-items-center rounded-full">
                           <Check className="size-3.5" aria-hidden />
                         </span>
                         {item}
@@ -89,7 +89,7 @@ export default function ServicesPage() {
                       <span className="font-mono text-xs tracking-widest uppercase">See it in action: </span>
                       {related.map((p, k) => (
                         <span key={p.slug}>
-                          <Link href={`/projects/${p.slug}`} className="text-navy-900 decoration-hivis-500 font-semibold underline decoration-2 underline-offset-4">
+                          <Link href={`/projects/${p.slug}`} className="text-navy-900 decoration-gold-600 font-semibold underline decoration-2 underline-offset-4">
                             {p.shortTitle}
                           </Link>
                           {k < related.length - 1 ? ", " : ""}
@@ -117,9 +117,9 @@ export default function ServicesPage() {
                 as="li"
                 key={c.title}
                 delay={(i % 2) * 0.1}
-                className="hover:border-caution-400/70 rounded-4xl border border-white/10 bg-white/4 p-8 transition-colors"
+                className="hover:border-gold-400/70 rounded-4xl border border-white/10 bg-white/4 p-8 transition-colors"
               >
-                <span className="text-caution-400 font-mono text-sm font-bold">0{i + 1}</span>
+                <span className="text-gold-400 font-mono text-sm font-bold">0{i + 1}</span>
                 <h3 className="font-display mt-3 text-3xl font-bold">{c.title}</h3>
                 <p className="mt-3 text-white/65">{c.body}</p>
               </Reveal>

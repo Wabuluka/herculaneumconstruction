@@ -22,13 +22,13 @@ export default function ContactPage() {
       icon: Phone,
       title: "Call us",
       lines: contact.phones.map((p) => ({ text: p, href: `tel:${p.replace(/\s/g, "")}` })),
-      tone: "bg-caution-400 text-navy-900",
+      tone: "bg-gold-400 text-navy-900",
     },
     {
       icon: MessageCircle,
       title: "WhatsApp",
       lines: [{ text: "Chat with us", href: `https://wa.me/${contact.whatsapp}` }],
-      tone: "bg-hivis-500 text-white",
+      tone: "bg-gold-400 text-navy-900",
     },
     {
       icon: Mail,

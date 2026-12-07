@@ -9,12 +9,12 @@ import type { ProjectWithImages } from "@/content/projects";
 import { site } from "@/content/site";
 
 const accentBg = {
-  gold: "bg-gold-500",
-  hivis: "bg-hivis-500",
-  caution: "bg-caution-400",
+  gold: "bg-gold-400",
+  ochre: "bg-gold-600",
+  sand: "bg-gold-200",
 } as const;
 
-/** Inner-page hero: big headline on a blueprint grid with an orange dimension tick. */
+/** Inner-page hero: big headline on a blueprint grid with an amber dimension tick. */
 export function PageHero({
   eyebrow,
   title,
@@ -31,7 +31,7 @@ export function PageHero({
       <Spotlight />
       <div
         aria-hidden
-        className="bg-hivis-500/25 pointer-events-none absolute -top-32 -right-32 size-[28rem] rounded-full blur-3xl"
+        className="bg-gold-400/20 pointer-events-none absolute -top-32 -right-32 size-[28rem] rounded-full blur-3xl"
       />
       <Container className="relative">
         <Eyebrow light>{eyebrow}</Eyebrow>
@@ -96,7 +96,7 @@ export function ProjectCard({
           </p>
           <h3 className="font-display mt-2 text-2xl leading-tight font-bold text-white sm:text-3xl">{project.title}</h3>
         </div>
-        <span className="text-navy-900 group-hover:bg-caution-400 grid size-12 shrink-0 place-items-center rounded-full bg-white transition-all duration-500 group-hover:rotate-45">
+        <span className="text-navy-900 group-hover:bg-gold-400 grid size-12 shrink-0 place-items-center rounded-full bg-white transition-all duration-500 group-hover:rotate-45">
           <ArrowUpRight className="size-5" aria-hidden />
         </span>
       </div>
@@ -109,20 +109,20 @@ export function CtaBand() {
   return (
     <section className="relative overflow-hidden py-24 sm:py-32">
       <Container>
-        <div className="bg-hivis-500 relative overflow-hidden rounded-[2.5rem] px-6 py-16 text-white sm:px-14 sm:py-20">
+        <div className="bg-gold-400 text-navy-900 relative overflow-hidden rounded-[2.5rem] px-6 py-16 sm:px-14 sm:py-20">
           <div aria-hidden className="bg-caution absolute -top-6 -right-24 h-14 w-[30rem] rotate-[18deg] opacity-90" />
           <div aria-hidden className="bg-caution absolute -bottom-6 -left-24 h-14 w-[30rem] rotate-[-12deg] opacity-90" />
           <div className="relative grid items-end gap-10 lg:grid-cols-[1.4fr_1fr]">
             <div>
-              <p className="font-mono text-xs font-semibold tracking-[0.2em] uppercase text-white/80">
+              <p className="font-mono text-xs font-semibold tracking-[0.2em] uppercase text-navy-900/75">
                 Got a project on the drawing board?
               </p>
               <h2 className="font-display mt-4 text-5xl leading-[0.95] font-extrabold tracking-tight sm:text-7xl">
-                Let’s build it <span className="text-navy-900">together.</span>
+                Let’s build it <span className="text-white">together.</span>
               </h2>
             </div>
             <div className="flex flex-col gap-4 lg:items-end">
-              <p className="max-w-sm text-white/90 lg:text-right">
+              <p className="text-navy-900/85 max-w-sm lg:text-right">
                 Tell us about your project and we’ll get back to you with next steps and a quote.
               </p>
               <div className="flex flex-wrap gap-3">
@@ -131,7 +131,7 @@ export function CtaBand() {
                 </Button>
                 <a
                   href={`https://wa.me/${site.contact.whatsapp}`}
-                  className="text-navy-900 hover:bg-caution-400 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold transition-colors"
+                  className="text-navy-900 hover:bg-navy-900 hover:text-white inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold transition-colors"
                 >
                   WhatsApp us
                 </a>

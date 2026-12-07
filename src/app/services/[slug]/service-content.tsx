@@ -7,6 +7,7 @@ import { Reveal, WipeReveal } from "@/components/motion";
 import { Container, Eyebrow, ProfileDownload } from "@/components/ui";
 import { Faq } from "@/components/faq";
 import { getService, services } from "@/content/services";
+import { guidesForService } from "@/content/guides";
 import { getProject } from "@/content/projects";
 import { faqs, processSteps } from "@/content/site";
 import { breadcrumbSchema, JsonLd, serviceSchema } from "@/lib/schema";
@@ -18,6 +19,7 @@ export async function ServiceContent({ params }: Pick<PageProps<"/services/[slug
 
   const related = service.relatedProjects.map(getProject).filter((p) => p !== undefined);
   const others = services.filter((s) => s.slug !== service.slug);
+  const relatedGuides = guidesForService(service.slug);
 
   return (
     <>
@@ -34,7 +36,7 @@ export async function ServiceContent({ params }: Pick<PageProps<"/services/[slug
         <div className="mt-10 flex flex-wrap items-center gap-4">
           <Link
             href="/services"
-            className="hover:text-caution-400 inline-flex items-center gap-2 font-mono text-xs tracking-widest text-white/70 uppercase"
+            className="hover:text-gold-400 inline-flex items-center gap-2 font-mono text-xs tracking-widest text-white/70 uppercase"
           >
             <ArrowLeft className="size-4" aria-hidden /> All services
           </Link>
@@ -68,7 +70,7 @@ export async function ServiceContent({ params }: Pick<PageProps<"/services/[slug
             <ul className="mt-8 grid gap-3 sm:grid-cols-2">
               {service.items.map((item) => (
                 <li key={item} className="flex items-center gap-3 rounded-xl bg-white px-4 py-3 font-medium shadow-sm">
-                  <span className="bg-caution-400 grid size-6 shrink-0 place-items-center rounded-full">
+                  <span className="bg-gold-400 grid size-6 shrink-0 place-items-center rounded-full">
                     <Check className="size-3.5" aria-hidden />
                   </span>
                   {item}
@@ -93,7 +95,7 @@ export async function ServiceContent({ params }: Pick<PageProps<"/services/[slug
           <ol className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-7">
             {processSteps.map((p) => (
               <li key={p.n} className="rounded-2xl bg-white/5 p-5">
-                <span className="text-caution-400 font-mono text-sm font-bold">{p.n}</span>
+                <span className="text-gold-400 font-mono text-sm font-bold">{p.n}</span>
                 <p className="font-display mt-2 text-xl font-bold">{p.title}</p>
                 <p className="mt-1 text-sm text-white/60">{p.body}</p>
               </li>
@@ -130,6 +132,27 @@ export async function ServiceContent({ params }: Pick<PageProps<"/services/[slug
         </Container>
       </section>
 
+      {relatedGuides.length > 0 && (
+        <nav aria-label="Related guides" className="pt-16">
+          <Container>
+            <p className="text-navy-900/50 font-mono text-xs tracking-[0.2em] uppercase">Helpful guides</p>
+            <ul className="mt-5 grid gap-3 md:grid-cols-2">
+              {relatedGuides.map((g) => (
+                <li key={g.slug}>
+                  <Link
+                    href={`/guides/${g.slug}`}
+                    className="hover:border-gold-400 block h-full rounded-2xl border-2 border-transparent bg-white p-5 shadow-sm transition-colors"
+                  >
+                    <span className="text-gold-600 font-mono text-xs tracking-widest uppercase">{g.category}</span>
+                    <span className="font-display mt-1 block text-lg font-bold">{g.title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </nav>
+      )}
+
       <nav aria-label="Other services" className="py-16">
         <Container>
           <p className="text-navy-900/50 font-mono text-xs tracking-[0.2em] uppercase">Other services</p>
@@ -138,7 +161,7 @@ export async function ServiceContent({ params }: Pick<PageProps<"/services/[slug
               <li key={o.slug}>
                 <Link
                   href={`/services/${o.slug}`}
-                  className="border-navy-900/15 hover:bg-caution-400 hover:border-caution-400 inline-block rounded-full border-2 px-5 py-2.5 font-semibold transition-colors"
+                  className="border-navy-900/15 hover:bg-gold-400 hover:border-gold-400 inline-block rounded-full border-2 px-5 py-2.5 font-semibold transition-colors"
                 >
                   {o.title}
                 </Link>

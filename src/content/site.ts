@@ -13,7 +13,7 @@ export const site = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://herculaneum.co.ug").replace(/\/$/, ""),
   founded: 2018,
   /** Bump when content changes; used for sitemap <lastmod>. */
-  contentUpdated: "2026-12-01",
+  contentUpdated: "2026-12-07",
   profilePdf: {
     href: "/downloads/herculaneum-company-profile-2026.pdf",
     label: "Company profile 2026",
@@ -21,7 +21,7 @@ export const site = {
   },
   contact: {
     addressLines: ["1st Floor, Kyengo Building", "Nalukolongo, Rubaga Division", "Kampala, Uganda"],
-    poBox: "P.O. Box 980, Wakiso",
+    poBox: "P.O. Box 141470, Kampala, Uganda",
     phones: ["+256 703 364 318", "+256 702 229 451"],
     // TODO(client): swap for a company-domain address (e.g. info@herculaneum.co.ug).
     email: "herculaneum980@gmail.com",
@@ -100,6 +100,7 @@ export const nav = [
   { href: "/services", label: "Services" },
   { href: "/projects", label: "Projects" },
   { href: "/team", label: "Team" },
+  { href: "/guides", label: "Guides" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
@@ -122,9 +123,18 @@ export const seo = {
     "PPDA registered contractor",
     "renovation contractors Kampala",
     "construction materials supplier Kampala",
+    "build a house in Uganda from abroad",
+    "cost of building a house in Uganda",
     "Herculaneum Construction",
   ],
 } as const;
+
+/**
+ * Public profiles of the company (Google Business Profile, Facebook, LinkedIn…).
+ * Feeds schema.org `sameAs`, which helps Google tie the website to the Maps listing.
+ * TODO(client): add the Google Business Profile URL once the listing is verified.
+ */
+export const profiles: string[] = [];
 
 /** Questions Ugandan clients and procurement officers actually ask. Answers use profile facts only. */
 export const faqs = [

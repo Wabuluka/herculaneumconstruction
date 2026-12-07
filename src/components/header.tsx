@@ -56,7 +56,7 @@ export function Header() {
                     {isActive(item.href) && (
                       <motion.span
                         layoutId="nav-pill"
-                        className="bg-caution-400 absolute inset-0 -z-10 rounded-full"
+                        className="bg-gold-400 absolute inset-0 -z-10 rounded-full"
                         transition={{ type: "spring", stiffness: 420, damping: 32 }}
                       />
                     )}
@@ -74,20 +74,20 @@ export function Header() {
               data-cursor="PDF"
               title={`Download ${site.profilePdf.label} (${site.profilePdf.size})`}
               aria-label={`Download ${site.profilePdf.label} (${site.profilePdf.size})`}
-              className="border-navy-900/15 text-navy-900 hover:bg-caution-400 hidden size-11 place-items-center rounded-full border bg-white transition-colors md:grid"
+              className="border-navy-900/15 text-navy-900 hover:bg-gold-400 hidden size-11 place-items-center rounded-full border bg-white transition-colors md:grid"
             >
               <FileDown className="size-5" aria-hidden />
             </a>
             <a
               href={`tel:${site.contact.phones[0].replace(/\s/g, "")}`}
-              className="bg-navy-900 hover:bg-hivis-500 hidden items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold text-white transition-colors lg:inline-flex"
+              className="bg-navy-900 hover:bg-gold-400 hover:text-navy-900 hidden items-center gap-2 rounded-full px-4 py-2.5 text-sm font-semibold text-white transition-colors lg:inline-flex"
             >
               <Phone className="size-4" aria-hidden />
               {site.contact.phones[0]}
             </a>
             <Link
               href="/contact"
-              className="bg-hivis-500 hover:bg-navy-900 hidden items-center gap-1.5 rounded-full px-4 py-2.5 text-sm font-semibold text-white transition-colors md:inline-flex lg:hidden"
+              className="bg-gold-400 text-navy-900 hover:bg-navy-900 hover:text-white hidden items-center gap-1.5 rounded-full px-4 py-2.5 text-sm font-semibold transition-colors md:inline-flex lg:hidden"
             >
               Get a quote <ArrowUpRight className="size-4" aria-hidden />
             </Link>
@@ -129,7 +129,7 @@ export function Header() {
                       onClick={() => setOpen(false)}
                       className={clsx(
                         "font-display flex items-baseline gap-3 text-5xl font-bold tracking-tight",
-                        item.href !== "/" && isActive(item.href) ? "text-caution-400" : "text-white",
+                        item.href !== "/" && isActive(item.href) ? "text-gold-400" : "text-white",
                       )}
                     >
                       <span className="text-gold-400 font-mono text-sm">0{i + 1}</span>
@@ -149,7 +149,7 @@ export function Header() {
               <a href={`mailto:${site.contact.email}`} className="block">
                 {site.contact.email}
               </a>
-              <a href={site.profilePdf.href} download className="text-caution-400 mt-3 flex items-center gap-2 font-semibold">
+              <a href={site.profilePdf.href} download className="text-gold-400 mt-3 flex items-center gap-2 font-semibold">
                 <FileDown className="size-4" aria-hidden /> Download company profile ({site.profilePdf.size})
               </a>
             </div>

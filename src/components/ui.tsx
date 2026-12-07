@@ -25,11 +25,11 @@ export function Eyebrow({
     <p
       className={clsx(
         "flex items-center gap-3 font-mono text-xs font-semibold tracking-[0.2em] uppercase",
-        light ? "text-gold-400" : "text-hivis-500",
+        light ? "text-gold-400" : "text-gold-600",
         className,
       )}
     >
-      <span aria-hidden className={clsx("h-px w-8", light ? "bg-gold-400" : "bg-hivis-500")} />
+      <span aria-hidden className={clsx("h-px w-8", light ? "bg-gold-400" : "bg-gold-600")} />
       {index && <span className={light ? "text-white/50" : "text-navy-900/40"}>{index} /</span>}
       {children}
     </p>
@@ -50,9 +50,9 @@ export function Button({ href, variant = "primary", children, className, ...rest
       href={href}
       className={clsx(
         "group/btn relative inline-flex items-center gap-2 overflow-hidden rounded-full px-6 py-3.5 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0",
-        variant === "primary" && "bg-hivis-500 hover:shadow-hivis-500/40 text-white hover:shadow-lg",
+        variant === "primary" && "bg-gold-400 hover:bg-gold-500 hover:shadow-gold-400/40 text-navy-900 hover:shadow-lg",
         variant === "dark" && "bg-navy-900 hover:bg-navy-800 text-white",
-        variant === "light" && "text-navy-900 hover:bg-caution-400 bg-white",
+        variant === "light" && "text-navy-900 hover:bg-gold-400 bg-white",
         variant === "outline" && "border-navy-900/20 text-navy-900 hover:border-navy-900 border-2",
         className,
       )}
@@ -104,7 +104,7 @@ export function TapeMarquee({
     <div
       className={clsx(
         "relative flex overflow-hidden py-3.5",
-        tone === "caution" ? "bg-caution-400 text-navy-900" : "bg-navy-900 text-caution-400",
+        tone === "caution" ? "bg-gold-400 text-navy-900" : "bg-navy-900 text-gold-400",
         className,
       )}
     >
@@ -144,13 +144,13 @@ export function ProfileDownload({ variant = "light", className }: { variant?: "l
       data-cursor="PDF"
       className={clsx(
         "group/dl inline-flex items-center gap-3 rounded-full py-2 pr-5 pl-2 text-sm font-semibold transition-all duration-300 hover:-translate-y-0.5",
-        variant === "light" && "text-navy-900 hover:bg-caution-400 bg-white",
+        variant === "light" && "text-navy-900 hover:bg-gold-400 bg-white",
         variant === "dark" && "bg-navy-900 hover:bg-navy-800 text-white",
-        variant === "outline" && "border-2 border-white/25 text-white hover:border-caution-400",
+        variant === "outline" && "border-2 border-white/25 text-white hover:border-gold-400",
         className,
       )}
     >
-      <span className="bg-caution-400 text-navy-900 grid size-9 place-items-center rounded-full transition-transform duration-300 group-hover/dl:translate-y-0.5">
+      <span className="bg-gold-400 text-navy-900 grid size-9 place-items-center rounded-full transition-transform duration-300 group-hover/dl:translate-y-0.5">
         <FileDown className="size-4" aria-hidden />
       </span>
       <span className="text-left leading-tight">

@@ -72,7 +72,7 @@ export function Cursor() {
       <motion.div
         className={clsx(
           "flex -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full font-mono text-[11px] font-bold tracking-widest uppercase",
-          label ? "bg-caution-400 text-navy-900 shadow-lg" : "bg-hivis-500 mix-blend-multiply",
+          label ? "bg-gold-400 text-navy-900 shadow-lg" : "bg-gold-600 mix-blend-multiply",
         )}
         animate={{
           width: label ? 84 : 14,
@@ -262,11 +262,11 @@ export function Preloader() {
           exit={{ y: "-100%" }}
           transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }}
         >
-          <LogoMark animate className="text-caution-400 w-36 sm:w-48" speed={0.55} />
+          <LogoMark animate className="text-gold-400 w-36 sm:w-48" speed={0.55} />
           <div className="mt-12 w-64 sm:w-80">
             <div className="flex justify-between font-mono text-xs tracking-widest text-white/60 uppercase">
               <span>{phase}…</span>
-              <span className="text-caution-400 tabular-nums">{pct}%</span>
+              <span className="text-gold-400 tabular-nums">{pct}%</span>
             </div>
             <div className="mt-3 h-2 overflow-hidden rounded-full bg-white/10">
               <div className="bg-caution h-full rounded-full" style={{ width: `${pct}%` }} />
