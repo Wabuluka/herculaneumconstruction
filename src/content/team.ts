@@ -15,8 +15,8 @@ export const team = [
     bio: "Oversees technical planning, engineering coordination, construction methodologies and the quality of project execution, working closely with project teams.",
   },
   {
-    slug: "linday-kamukuru",
-    name: "Linday Kamukuru",
+    slug: "linday-kamukulu",
+    name: "Linday Kamukulu",
     role: "Business Development & Relationship Manager",
     bio: "Leads our business development activities and manages relationships with clients, partners and other key stakeholders.",
   },
