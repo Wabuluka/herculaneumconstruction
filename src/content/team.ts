@@ -1,6 +1,5 @@
 // Source: company profile p.12. Headshots not supplied yet – cards fall back to initials.
 // TODO(client): add headshots (src/assets/team/<slug>.jpg) and years of experience.
-// TODO(client): confirm spelling of "Linday".
 export const team = [
   {
     slug: "simon-bayingana",
@@ -15,8 +14,8 @@ export const team = [
     bio: "Oversees technical planning, engineering coordination, construction methodologies and the quality of project execution, working closely with project teams.",
   },
   {
-    slug: "linday-kamukulu",
-    name: "Linday Kamukulu",
+    slug: "lindsay-kamukulu",
+    name: "Lindsay Kamukulu",
     role: "Business Development & Relationship Manager",
     bio: "Leads our business development activities and manages relationships with clients, partners and other key stakeholders.",
   },

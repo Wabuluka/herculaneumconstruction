@@ -65,6 +65,6 @@ Without `RESEND_API_KEY` the form shows a friendly "please email/call us" messag
 ## Outstanding content (search the code for `TODO(client)`)
 - Real domain (`site.url`) and company email address
 - Client names, contract values, durations and confirmed years/locations per project
-- Official spelling of the Balikuddembe church name; spelling of "Linday"
+- Official spelling of the Balikuddembe church name
 - Team headshots (cards currently show initials)
 - Confirm the WhatsApp number and which material lines are supplied
